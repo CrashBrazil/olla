@@ -1,0 +1,15 @@
+version: '3.9'
+services:
+  database:
+    image: mysql:9.7.1
+    ports:
+      - "9000:3306"
+    environment:
+      MYSQL_ROOT_HOST: '%'
+      MYSQL_ROOT_PASSWORD: "CrashDocker"
+      MYSQL_DATABASE: "bellatrix"
+    networks:
+      - database_network
+
+networks:
+  database_network:
